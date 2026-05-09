@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salt and Pepper Catering — Premium Catering Cape Town</title>
+    <meta name="description" content="Since 2004, Salt and Pepper Catering has provided bespoke private catering for weddings, corporate functions, and private events in Cape Town.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">
+                <img src="images/logo.png" alt="Salt and Pepper Catering" class="logo-img">
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">What We Do</a></li>
+                    <li><a href="#tasters" class="nav-link">Tasters</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <a href="https://www.saltandpeppercatering.co.za/quote_request.php" class="btn btn-primary nav-cta">Request a Quote</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-slides">
+            <div class="hero-slide active" style="background-image: url('images/hero1.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('images/hero2.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('images/hero3.jpg')"></div>
+            <div class="hero-slide" style="background-image: url('images/hero4.jpg')"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <p class="hero-since">Since 2004</p>
+            <h1 class="hero-title">Bespoke Catering for Unforgettable Events</h1>
+            <p class="hero-subtitle">Private catering, corporate functions &amp; weddings in Cape Town — crafted with passion, precision, and the finest ingredients.</p>
+            <div class="hero-actions">
+                <a href="https://www.saltandpeppercatering.co.za/quote_request.php" class="btn btn-primary btn-lg">Request a Quote</a>
+                <a href="#tasters" class="btn btn-outline btn-lg">View Our Tasters</a>
+            </div>
+        </div>
+        <div class="hero-nav">
+            <button class="hero-dot active" data-slide="0"></button>
+            <button class="hero-dot" data-slide="1"></button>
+            <button class="hero-dot" data-slide="2"></button>
+            <button class="hero-dot" data-slide="3"></button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image">
+                    <img src="images/about.jpg" alt="Salt and Pepper Catering team">
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">About Us</span>
+                    <h2 class="section-title">The reputation of our company is based on the last meal served</h2>
+                    <p class="about-text">Salt and Pepper Catering is owned and managed by James and Gushelah Shipton, who both have extensive international catering experience. We have worked on events ranging from large scale corporate functions in grand museums to small intimate dinners in private homes and lavish cocktail parties in Government buildings and Royal Palaces.</p>
+                    <p class="about-text">Our philosophy and approach to food is simple: freshness, quality and seasonal produce form the basis for all our menus. We believe our menus should speak for themselves — well balanced and using the finest ingredients available.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number" data-target="20">0</span>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="1000">0</span>
+                            <span class="stat-label">Events Catered</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number" data-target="100">0</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Our Services</h2>
+                <p class="section-desc">Although we're an enthusiastic food-led catering company, we realise delicious food is no good without exemplary service and event management.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Canapés</h3>
+                    <p class="service-desc">Cold, hot and dessert canapés inspired by fashion, travel, design and the finest seasonal ingredients. Perfect for cocktail events and networking.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 3h18v18H3V3z"/>
+                            <path d="M9 3v18"/>
+                            <path d="M15 3v18"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Bowl Food &amp; Mini Meals</h3>
+                    <p class="service-desc">Small versions of your favourite starter and main courses served in china bowls and noodle boxes. Ideal for networking events — no queues at buffets.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Sit-Down Courses</h3>
+                    <p class="service-desc">Whether it's a wedding for 200 or an intimate dinner for 10, we offer seasonal sit-down starters, main courses and desserts crafted from the finest ingredients.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M8 14s1.5 2 4 2 4-2 4-2"/>
+                            <line x1="9" y1="9" x2="9.01" y2="9"/>
+                            <line x1="15" y1="9" x2="15.01" y2="9"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Themed Food Stalls</h3>
+                    <p class="service-desc">A modern alternative to traditional buffets. From Asian and Indian to Sushi and Oyster Bars — adding food theatre to your event as chefs prepare on show.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <path d="M9 3v18"/>
+                            <path d="M15 3v18"/>
+                            <path d="M3 9h18"/>
+                            <path d="M3 15h18"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Event Management</h3>
+                    <p class="service-desc">We guide you through every aspect of planning, design and styling — from florists and lighting to linens, glassware and table settings. We exceed your expectations.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="9" cy="7" r="4"/>
+                            <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                            <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Private &amp; Corporate</h3>
+                    <p class="service-desc">Weddings, private dinners, corporate functions, product launches, movie set catering and more. Every event individually quoted with a bespoke menu designed for you.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tasters / Menu Section -->
+    <section class="section tasters" id="tasters">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Our Food</span>
+                <h2 class="section-title">Tasters &amp; Menu Concepts</h2>
+                <p class="section-desc">At Salt and Pepper we are passionate about continuously developing our menus, taking inspiration from fashion, travel, design, culture and the finest ingredients.</p>
+            </div>
+            <div class="tasters-grid">
+                <div class="taster-card">
+                    <div class="taster-image">
+                        <img src="images/food1.jpg" alt="Canapés selection">
+                    </div>
+                    <div class="taster-info">
+                        <h3>Canapés</h3>
+                        <p>Cold, hot and dessert canapés — always evolving, always inspiring.</p>
+                        <ul class="taster-list">
+                            <li>Cold Canapés</li>
+                            <li>Hot Canapés</li>
+                            <li>Dessert Canapés</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="taster-card">
+                    <div class="taster-image">
+                        <img src="images/food2.jpg" alt="Bowl food presentation">
+                    </div>
+                    <div class="taster-info">
+                        <h3>Bowl Foods &amp; Mini Meals</h3>
+                        <p>Small versions of your favourite dishes served in bowls and noodle boxes.</p>
+                        <ul class="taster-list">
+                            <li>Perfect for Networking</li>
+                            <li>No Queues at Buffets</li>
+                            <li>Unique Dining Experience</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="taster-card">
+                    <div class="taster-image">
+                        <img src="images/food3.jpg" alt="Sit-down course">
+                    </div>
+                    <div class="taster-info">
+                        <h3>Sit-Down Courses</h3>
+                        <p>Seasonal menus updated regularly — from starters to show-stopping desserts.</p>
+                        <ul class="taster-list">
+                            <li>Sit Down Starters</li>
+                            <li>Main Course</li>
+                            <li>Desserts</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="taster-card">
+                    <div class="taster-image">
+                        <img src="images/food4.jpg" alt="Buffet food stalls">
+                    </div>
+                    <div class="taster-info">
+                        <h3>Themed Food Stalls</h3>
+                        <p>Food theatre at its best — chefs preparing fresh dishes live at your event.</p>
+                        <ul class="taster-list">
+                            <li>Asian &amp; Indian Stations</li>
+                            <li>Sushi &amp; Oyster Bars</li>
+                            <li>Interactive Dining</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="section gallery" id="gallery">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Gallery</span>
+                <h2 class="section-title">A Taste of What We Do</h2>
+                <p class="section-desc">From elegant canapés to grand-scale events — see the quality and care we bring to every occasion.</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="images/hero1.jpg" alt="Event catering"></div>
+                <div class="gallery-item"><img src="images/hero2.jpg" alt="Catering presentation"></div>
+                <div class="gallery-item"><img src="images/hero3.jpg" alt="Food preparation"></div>
+                <div class="gallery-item"><img src="images/hero4.jpg" alt="Dining setup"></div>
+                <div class="gallery-item"><img src="images/food5.jpg" alt="Canapés display"></div>
+                <div class="gallery-item"><img src="images/food6.jpg" alt="Dessert presentation"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header center">
+                <span class="section-tag">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The catering was phenomenal. Every guest commented on the great meal and fantastic presentation. The team was professional, attentive, and went above and beyond."</p>
+                    <div class="testimonial-author">
+                        <span class="testimonial-name">Cindy Sheard</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Salt and Pepper exceeded our expectations. The food was stunning, and by the end of the night there was not a crumb left. Their attention to detail is remarkable."</p>
+                    <div class="testimonial-author">
+                        <span class="testimonial-name">Michael Nixon</span>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Thank you for your incredible service. The food was world-class and your team made our event absolutely seamless. We cannot recommend you enough."</p>
+                    <div class="testimonial-author">
+                        <span class="testimonial-name">Carmen Conradie</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get in Touch</span>
+                    <h2 class="section-title">Let's Create Something Delicious</h2>
+                    <p class="contact-text">Ready to discuss your event? We'd love to hear from you. Reach out for a consultation and let us create the perfect menu for your occasion.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Unit B21, Icon Business Park, Fourie Street, Brackenfell, 7580</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <a href="tel:+27219823727">+27 21 982 3727</a>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <a href="mailto:info@saltandpeppercatering.co.za">info@saltandpeppercatering.co.za</a>
+                        </div>
+                    </div>
+                    <div class="contact-social">
+                        <a href="https://web.facebook.com/saltandpeppercateringevents/" target="_blank" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <form action="https://www.saltandpeppercatering.co.za/quote_request.php" method="GET" class="form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="e.g. John Smith">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" placeholder="+27 82 123 4567">
+                        </div>
+                        <div class="form-group">
+                            <label for="event">Event Type</label>
+                            <select id="event" name="event">
+                                <option value="">Select event type...</option>
+                                <option value="wedding">Wedding</option>
+                                <option value="corporate">Corporate Function</option>
+                                <option value="private">Private Dinner</option>
+                                <option value="cocktail">Cocktail / Canapés Event</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Tell us about your event</label>
+                            <textarea id="message" name="message" rows="4" placeholder="Date, guest count, style, dietary requirements..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">Send Enquiry</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <img src="images/logo-white.png" alt="Salt and Pepper Catering" class="footer-logo">
+                    <p>Since 2004, providing bespoke private catering for unforgettable events in Cape Town and beyond.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#tasters">Tasters</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#services">Canapés</a></li>
+                        <li><a href="#services">Bowl Foods</a></li>
+                        <li><a href="#services">Sit-Down Courses</a></li>
+                        <li><a href="#services">Themed Food Stalls</a></li>
+                        <li><a href="#services">Event Management</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>+27 21 982 3727</p>
+                    <p>info@saltandpeppercatering.co.za</p>
+                    <p>Brackenfell, Cape Town</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Salt and Pepper Catering. All rights reserved. Redesigned by DM Tech Solutions.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
